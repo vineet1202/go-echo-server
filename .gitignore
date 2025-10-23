@@ -1,0 +1,26 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of 'go build'
+/bin/
+/build/
+
+# Dependency directories
+/vendor/
+
+# IDE/editor files
+*.vscode/
+*.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.env
